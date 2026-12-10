@@ -1,8 +1,8 @@
 import torch
 
 def find_device() -> torch.device:
-    mps_available = torch.backends.mps.is_available()
-    if mps_available:
+    
+    if torch.backends.mps.is_available():
         print("mps available")
         device = torch.device("mps")
     else:
