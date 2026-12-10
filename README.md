@@ -64,7 +64,7 @@ Waypoint serves small open-source language models to many users at once. It has 
 
 | Layer | Tools |
 |---|---|
-| Language | Python 3.12 |
+| Language | Python 3.15 |
 | Model | PyTorch (Apple `mps` backend), Hugging Face `transformers` for weights and tokenizer |
 | API | FastAPI, `asyncio`, Server-Sent Events |
 | Packaging | `uv`, Docker |
